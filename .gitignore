@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.env
+results/
+results_math/
+clean_results/
+*.json
+*.jsonl
+*.csv
+*.parquet
+*.npy
+*.npz
+*.log
+*.png
+*.pdf
